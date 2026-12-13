@@ -1,0 +1,53 @@
+{
+  "name": "trash-pickup-card",
+  "version": "0.01",
+  "description": "Home Assistant card that shows when to put the trash and recycling out, with an animated curb scene and holiday-aware schedule.",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "type": "module",
+  "main": "dist/trash-pickup-card.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test && npm run build",
+    "bump": "node scripts/release/bump.mjs",
+    "deploy": "npm run build && node scripts/deploy.mjs",
+    "shots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "lit": "^3.3.3",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^26.6.5",
+    "@types/three": "^0.187.0",
+    "happy-dom": "^21.0.4",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.5",
+    "vitest": "^5.0.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kedube/ha-trash-card.git"
+  },
+  "homepage": "https://github.com/kedube/ha-trash-card#readme",
+  "bugs": {
+    "url": "https://github.com/kedube/ha-trash-card/issues"
+  },
+  "keywords": [
+    "home-assistant",
+    "hacs",
+    "lovelace",
+    "custom-card",
+    "trash",
+    "recycling",
+    "waste-collection"
+  ],
+  "engines": {
+    "node": ">=22"
+  }
+}
